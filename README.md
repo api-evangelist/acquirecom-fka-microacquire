@@ -82,6 +82,12 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Acquire.com (fka MicroAcquire) Domain Security](https://apis.io/security/acquirecom-fka-microacquire/acquirecom-fka-microacquire-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Acquire.com (fka MicroAcquire) Plans Pricing](https://apis.io/plans/acquirecom-fka-microacquire/acquirecom-fka-microacquire-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -96,7 +102,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 15.4** — emerging · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 15.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -136,6 +142,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
